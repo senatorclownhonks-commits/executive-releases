@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "executive-releases",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "executive-releases",
+			"database_id": "971904fc-4dd4-43f0-8c55-1906b17b2da4"
+		}
+	]
+}
